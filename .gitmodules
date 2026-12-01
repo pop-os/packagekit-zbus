@@ -1,8 +1,8 @@
 [submodule "PackageKit"]
 	path = PackageKit
 	url = https://github.com/PackageKit/PackageKit.git
-	branch = main
+	branch = stable-1.4.x
 [submodule "zbus"]
 	path = zbus
-	url = https://github.com/jackpot51/zbus
+	url = https://github.com/z-galaxy/zbus
 	branch = main
